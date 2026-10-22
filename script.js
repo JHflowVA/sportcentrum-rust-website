@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', function () {
       cookieMelding.innerHTML =
         '<div class="cookie-melding-inner">' +
           '<p>We gebruiken cookies om bezoekers te tellen. ' +
-          '<a href="privacy.html">Meer info</a></p>' +
+          '<a href="/privacy.html">Meer info</a></p>' +
           '<div class="cookie-knoppen">' +
             '<button type="button" class="cookie-knop" data-keuze="nee">Weigeren</button>' +
             '<button type="button" class="cookie-knop" data-keuze="ja">Accepteren</button>' +
